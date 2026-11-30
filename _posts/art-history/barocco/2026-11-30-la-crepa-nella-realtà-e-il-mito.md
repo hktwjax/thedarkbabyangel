@@ -8,6 +8,9 @@ categories: [Art History, barocco]
 In questo primo appuntamento dedicato a Caravaggio parliamo di due delle sue opere più celebri e diverse tra loro.
 
 ## Canestra di frutta
+
+![Canestra di frutta di Caravaggio]({{ '/assets/images/canestra-di-frutta.jpg' | relative_url }})
+
 È un olio su tela di piccole dimensioni realizzato intorno al 1595/1596 e acquistato dal cardinale di Milano, Federico Borromeo. 
 Il soggetto è una semplice natura morta rappresentata da una canestra di frutta in vimini intrecciati. È l’osservazione minuziosa della realtà “al naturale”. Ogni aspetto è rappresentato con attenzione e meticolosità straordinaria. 
 La struttura è molto studiata in ogni sua parte. 
@@ -16,6 +19,9 @@ Il colore della parete fa risaltare le foglie e la frutta. Se guardiamo con atte
 Con questo Caravaggio ci vuole rappresentare la realtà oggettiva e umana, che è dominata dall’incombere della morte. 
 
 ## Testa di Medusa 
+
+![Testa di Medusa di Caravaggio]({{ '/assets/images/testa-di-medusa.jpg' | relative_url }})
+
 Commissionata dal cardinal Del Monte che la donò a Ferdinando I de’ Medici.
 Anche questo è un olio su tela a sua volta incollato su uno scudo di legno di forma leggermente convessa. 
 Caravaggio rappresenta con forte realismo la testa mozzata e sanguinante della Medusa, con il groviglio di serpenti in testa. 
