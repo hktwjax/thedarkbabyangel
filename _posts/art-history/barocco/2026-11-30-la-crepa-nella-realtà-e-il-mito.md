@@ -9,9 +9,7 @@ In questo primo appuntamento dedicato a Caravaggio parliamo di due delle sue ope
 
 ## Canestra di frutta
 
-<p align="center">
-  <img src="/assets/images/canestra-di-frutta.jpg" alt="Canestra di frutta di Caravaggio" style="width: 100%; max-width: 600px; height: auto;">
-</p>
+<img src="/assets/images/canestra-di-frutta.jpg" alt="Canestra di frutta di Caravaggio" style="display: block; width: 100%; max-width: 600px; height: auto; margin: 15px 0;">
 
 È un olio su tela di piccole dimensioni realizzato intorno al 1595/1596 e acquistato dal cardinale di Milano, Federico Borromeo. 
 Il soggetto è una semplice natura morta rappresentata da una canestra di frutta in vimini intrecciati. È l’osservazione minuziosa della realtà “al naturale”. Ogni aspetto è rappresentato con attenzione e meticolosità straordinaria. 
@@ -22,9 +20,7 @@ Con questo Caravaggio ci vuole rappresentare la realtà oggettiva e umana, che �
 
 ## Testa di Medusa 
 
-<p align="center">
-  <img src="/assets/images/testa-di-medusa.jpg" alt="Testa di Medusa di Caravaggio" style="width: 100%; max-width: 600px; height: auto; border-radius: 50%;">
-</p>
+<img src="/assets/images/testa-di-medusa.jpg" alt="Testa di Medusa di Caravaggio" style="display: block; width: 100%; max-width: 600px; height: auto; margin: 15px 0;">
 
 Commissionata dal cardinal Del Monte che la donò a Ferdinando I de’ Medici.
 Anche questo è un olio su tela a sua volta incollato su uno scudo di legno di forma leggermente convessa. 
