@@ -10,6 +10,8 @@ Caravaggio realizza tre dipinti: la Vocazione di San Matteo (sulla parete sinist
 
 ## Vocazione di San Matteo 
 
+<img src="/assets/images/la-vocazione.jpg" alt="Vocazione di San Matteo di Caravaggio" style="display: block; width: 100%; max-width: 600px; height: auto; margin: 15px 0;">
+
 Il dipinto raffigura, secondo la tradizione evangelica, il momento in cui Gesù sceglie il pubblicano Matteo, cioè colui che riscuoteva le tasse dovute a Roma.
 La scena viene rappresentata in un locale oscuro, disadorno e semplice. 
 All’estrema destra ci sono San Pietro, quasi di spalle, e Cristo, il cui braccio destro è teso verso il futuro apostolo. 
