@@ -5,10 +5,11 @@ date: 2026-12-13
 categories: [Art History, barocco]
 ---
 
-## Vocazione di San Matteo 
-
 Nel 1599 Caravaggio ottiene l’incarico per la decorazione della Cappella Contarelli. 
 Caravaggio realizza tre dipinti: la Vocazione di San Matteo (sulla parete sinistra), il San Matteo e l’Angelo (sulla parete centrale) e il Martirio di San Matteo (sulla parete destra). 
+
+## Vocazione di San Matteo 
+
 Il dipinto raffigura, secondo la tradizione evangelica, il momento in cui Gesù sceglie il pubblicano Matteo, cioè colui che riscuoteva le tasse dovute a Roma.
 La scena viene rappresentata in un locale oscuro, disadorno e semplice. 
 All’estrema destra ci sono San Pietro, quasi di spalle, e Cristo, il cui braccio destro è teso verso il futuro apostolo. 
